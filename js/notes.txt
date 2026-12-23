@@ -1,0 +1,7 @@
+Things That Confused Me
+
+1. HTTP Headers: I found HTTP headers confusing because there were a lot of information in it.
+
+2. Linux Commands: Some Linux commands were difficult to understand, especially their syntax, and practical use in the terminal.
+
+3. HTTP Response: I was confused about how an HTTP response works.
