@@ -1,2 +1,0 @@
-whoami -> kiran
-date -> Wed Dec 23 06:57:19 PM +0545 2026
