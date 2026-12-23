@@ -1,0 +1,49 @@
+
+Website 1: f1soft.com
+
+IP Addresses: 172.67.192.112,1 04.21.76.96
+Status Code: 200 
+Selected Header:  server: cloudflare
+What I think it means: The website uses Cloudflare to manage incoming traffic and provide security and performance services.
+
+
+Website 2: daraz.com.np
+-
+IP Addresses: 47.246.167.168, 47.246.174.23, 47.246.167.152, 47.246.174.148
+Status Code: 301
+Selected Header: location: https://www.daraz.com.np/
+What I think it means: The server is telling the browser that the website has permanently moved to a new URL. It redirects visitors from daraz.com.np to www.daraz.com.np.
+
+
+Website 3: lftechnology.com
+IP Addresses: 54.182.2.116, 54.182.2.108, 54.182.2.126, 54.182.2.65
+Status Code: 302
+Selected Header: location: https://www.lftechnology.com/
+What I think it means: The server is temporarily redirecting visitors to another URL, which includes www. The browser should visit the new URL to access the website.
+
+
+Website 4: vercel.com
+
+IP Addresses: 64.239.109.65, 64.239.123.129
+Status Code: 200
+Selected Header: x-vercel-cache: HIT
+What I think it means: Vercel has served the requested content from its cache instead of generating or fetching the content again from the original server. This helps improve website loading speed.
+
+
+Website 5: forbes.com
+
+IP Addresses: 151.101.66.49, 151.101.194.49, 151.101.130.49, 151.101.2.49
+Status Code: 403
+Selected Header: server: DataDome
+What I think it means: The website uses DataDome to protect itself against bots and suspicious traffic. My request was blocked, so the server returned a 403 Forbidden response.
+ 
+
+ASSIGNMENT QUESTIONS
+====================
+
+1. Which site gave you more than one IP address?
+-> All five websites gave me more than one IP address.
+2. Which site didn't answer 200? What was the server trying to tell you?
+-> Daraz returned 301, meaning its website has permanently moved to another URL. LF Technology returned 302, meaning it temporarily redirects visitors to another URL. Forbes returned 403, meaning my request was forbidden or blocked by its security system.
+3. What was the hardest thing in Week 1, and when did it finally make sense?
+-> Understanding HTTP response headers was difficult for me. When I practice with few URLs , it finally made sense for me.
