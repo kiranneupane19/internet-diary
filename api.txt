@@ -1,0 +1,42 @@
+Step 1:
+"public_repos": 1,
+"created_at": "2023-06-14T15:26:57Z",
+
+Step 2:
+HTTP Status Code: 404 Not Found
+The requested user does not exist. GitHub received and processed the request but could not find the requested resource.
+
+Step 3: HTTP Basic Authentication
+HTTP Status Code: 200 OK
+
+Response:
+{
+  "authenticated": true,
+  "user": "kiranneupane19",
+  "authorized": true
+}
+The server successfully authenticated the user because the requested username and password matched the expected credentials. 
+
+
+B. Wrong Password
+HTTP Status Code: 401 Unauthorized
+
+Response:
+{
+  "authenticated": false,
+  "user": "kiranneupane19",
+  "authorized": false
+}
+Authentication failed because the requested password was incorrect.
+
+
+C. Without Authentication
+HTTP Status Code: 401 Unauthorized
+
+Response:
+{
+  "authenticated": false,
+  "user": "",
+  "authorized": false
+}
+Authentication failed because no credentials were provided. 
