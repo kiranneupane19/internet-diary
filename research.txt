@@ -1,0 +1,31 @@
+1:
+Website 1: f1soft.com
+Country: US
+City: San Francisco
+Company: Cloudflare, Inc.
+
+Website 2: daraz.com.np
+Country: Singapore
+City: Singapore
+Company: Alibaba Technology Co., Ltd
+
+Website 3: lftechnology.com
+Country: India
+City: Delhi
+Company: Amazon.com, Inc.
+
+Website 4: vercel.com
+Country: US
+City: Miami
+Company: Amazon.com, Inc.
+
+Website 5: forbes.com
+Country: US
+City: San Francisco
+Company: Fastly Inc
+
+2:
+CDN -> A network of distributed servers that helps deliver website content efficiently.
+
+3:
+I was confused in server header. The Server header is an HTTP response header that identifies the software handling a website's HTTP requests. For example, server: cloudflare indicates that Cloudflare is identified as the server handling the response.
