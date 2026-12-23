@@ -1,0 +1,135 @@
+f1soft.com
+HTTP/2 200 
+date: Wed, 23 Dec 2026 13:16:33 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+cache-control: max-age=0, must-revalidate, no-cache, no-store, private
+pragma: no-cache
+expires: Fri, 01 Jan 1990 00:00:00 GMT
+set-cookie: XSRF-TOKEN=eyJpdiI6InZLSkpwZVltTzhyZzd5azRLTngrcVE9PSIsInZhbHVlIjoiNVRoaWFhemdYSHdEYzkyckpkbnF4cjFEU0JOdEJubVZVVjNNTXR4VDFSc0VKTCsybExxK3dCM0lFNGhzVVZzQVR6bllpYkhPNEtMZlova3lRcWQyYXEyaEdURmRwSGNHQmZ0eHpvS3IyclVKeG5vejJBdWx0MFRpS3BuVm11eWgiLCJtYWMiOiJhMjI2NWY1ZGE4YzQ4ZDA5MTZmYzAzNGNkOWMyN2I0OGEwM2NlYWRjOWU2MDQxNmZmM2FhOTVlNmIyOGVhYzcwIiwidGFnIjoiIn0%3D; expires=Wed, 23 Dec 2026 15:16:32 GMT; Max-Age=7200; path=/; secure; samesite=lax
+set-cookie: f1soft-group-website-session=eyJpdiI6IjhzUmQzeGpJU1U3TUx6Y0d0SUx3VFE9PSIsInZhbHVlIjoiaTh0VTBYTCtrYlpCWHFNTlUxc3Bhb1hQSVdURUFZMDc0bVZrUXM1bmdiSDZZVExBekpYUmdpWS9VTklqS2duSFVIWFUxUDJJM3Q5bG1EeGpwdXliRTlScDNxdEY5ejdud2l5QSt0OU9LbkxtT2pCeXNuTis4RFhnY0lmUHBRejAiLCJtYWMiOiI5MDNmN2FjNjEwZTRmNDVlOGI4MDhiZDUwMjAwZWQxYmI3MzE4NTg3MWYzMjZlNTU1NzM0OGFiNDlmNTIyNWM4IiwidGFnIjoiIn0%3D; expires=Wed, 23 Dec 2026 15:16:32 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=c1gxEBYqpWrOSa2mONpDa4VFsCpI1qpOy5RcL4rdJBMYLJkQ1bN0AQ%2FvkhZXfqOadOFZtd%2Fpzl2KFExRPfLDwyUvNH6IeQVtUPn1W3UyCzWQCfrfFrphhMEMCG%2BWANk%2F4%2BL2UuZ08%2BocQSA7zQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+referrer-policy: same-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+cf-ray: a6e7a430af7d9e77-KTM
+alt-svc: h3=":443"; ma=86400
+
+daraz.com.np
+HTTP/2 200 
+date: Wed, 23 Dec 2026 13:16:33 GMT
+content-type: text/html; charset=utf-8
+vary: Accept-Encoding
+vary: Accept-Encoding
+vary: Accept-Encoding
+x-server-id: 28c3d6b2523ca52c32ad72931842b19a5b5e4884cfe9e7623462708c1536c38e7a86a5a8c7918b1721bc758116bc5e4d
+cache-control: max-age=60, s-maxage=120
+beacon-proxy: off
+vary: Ali-Detector-Type, Ali-Hng, X-Host, Accept-Encoding, Origin
+etag: W/"33c5a-Oh9Wssz+0tUd70hbYVFbVtVu9To"
+x-readtime: 46
+via: wormhole-cache011008194064.lazada-sg.sg52[51,304-0,H], wormhole-cache033065058160.lazada-sg.sg52[0,200-0,H]
+age: 14
+x-cache: HIT TCP_MEM_HIT dirn:0:48738357 mlen:-1
+vary: User-Agent
+cache-control: private, no-cache, no-store
+server: Tengine/Aserver
+eagleeye-traceid: 2102fcda17980317935603583ed05d
+strict-transport-security: max-age=31536000
+timing-allow-origin: *
+
+lftechnology.com
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+content-length: 139054
+date: Thu, 10 Dec 2026 05:47:39 GMT
+etag: "3xq1kuqp0v2z9a"
+x-nextjs-cache: HIT
+x-nextjs-prerender: 1
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+x-powered-by: Next.js
+cache-control: s-maxage=31536000
+vary: Accept-Encoding
+x-cache: Hit from cloudfront
+via: 1.1 58ae4e39408a6d0a576d70c9f855b9e4.cloudfront.net (CloudFront)
+x-amz-cf-pop: DEL54-P8
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: sjwTfUteKlU9ZC6tBXMzcNENh46It99KAOj90AH5rPDkiIvdgwbGIQ==
+age: 1150134
+
+vercel.com
+HTTP/2 200 
+accept-ch: Sec-CH-Prefers-Color-Scheme
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 2093
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-security-policy: default-src 'self' vercel.com *.vercel.com *.vercel.sh vercel.live assets.vercel.com wss://*.vercel.com *.codesandbox.io https://www.youtube-nocookie.com;script-src 'self' vercel.com *.vercel.com *.vercel.sh vercel.live va.vercel-scripts.com chrome-extension://* https://vercel.live assets.vercel.com wss://*.vercel.com *.codesandbox.io https://www.youtube-nocookie.com 'inline-speculation-rules' 'unsafe-eval' 'unsafe-inline' blob: https://www.youtube.com cdp.vercel.com https://*.fides-cdn.ethyca.com;style-src 'self' vercel.com *.vercel.com *.vercel.sh vercel.live https://vercel.live 'unsafe-inline' assets.vercel.com wss://*.vercel.com *.codesandbox.io https://www.youtube-nocookie.com;img-src 'self' blob: data: vercel.com *.vercel.sh vercel.live https://vercel.live https://vercel.com https://assets.vercel.com assets.vercel.com https://github.com/haydenbleasel.png https://github.com/openai.png https://avatars.githubusercontent.com/u/4142719 https://avatars.githubusercontent.com/u/14957082 https://cdn.raster.app https://images.ctfassets.net https://7nyt0uhk7sse4zvn.public.blob.vercel-storage.com https://lishhsx6kmthaacj.public.blob.vercel-storage.com https://mxpmvzzjgr9hogon.public.blob.vercel-storage.com https://image.mux.com https://fvqcrhkhgatlyl2m.public.blob.vercel-storage.com https://k2mkucxia43oc7fa.public.blob.vercel-storage.com https://py8fhxnkzwtsqdo9.public.blob.vercel-storage.com https://sefv1owa9ikadhua.public.blob.vercel-storage.com https://0plb106nqtqzwjym.public.blob.vercel-storage.com https://i.ytimg.com pbs.twimg.com https://*.litix.io;media-src 'self' vercel.com *.vercel.com *.vercel.sh vercel.live blob: data: assets.vercel.com wss://*.vercel.com *.codesandbox.io https://www.youtube-nocookie.com https://eleven-public-cdn.elevenlabs.io https://lishhsx6kmthaacj.public.blob.vercel-storage.com https://fvqcrhkhgatlyl2m.public.blob.vercel-storage.com https://sefv1owa9ikadhua.public.blob.vercel-storage.com https://0plb106nqtqzwjym.public.blob.vercel-storage.com https://video.twimg.com https://*.mux.com https://*.litix.io https://ejiidnob33g9ap1r.public.blob.vercel-storage.com;connect-src data: 'self' vercel.com *.vercel.com *.vercel.sh vercel.live https://vercel.live wss://ws-us3.pusher.com wss://*.vercel.com *.codesandbox.io assets.vercel.com https://www.youtube-nocookie.com https://*.contentful.com https://lishhsx6kmthaacj.public.blob.vercel-storage.com https://fvqcrhkhgatlyl2m.public.blob.vercel-storage.com https://sefv1owa9ikadhua.public.blob.vercel-storage.com https://0plb106nqtqzwjym.public.blob.vercel-storage.com wss://ai-gateway.vercel.sh www.vercel-status.com *.ingest.sentry.io *.ingest.us.sentry.io react-tweet.vercel.app https://*.mux.com https://*.litix.io https://sockjs-us3.pusher.com https://ejiidnob33g9ap1r.public.blob.vercel-storage.com https://unpkg.com/@rive-app/ https://cdn.jsdelivr.net/npm/@rive-app/ cdp.vercel.com https://*.fides-cdn.ethyca.com;font-src 'self' vercel.live https://vercel.live https://assets.vercel.com *.vercel.sh vercel.com https://lishhsx6kmthaacj.public.blob.vercel-storage.com https://k2mkucxia43oc7fa.public.blob.vercel-storage.com;frame-src 'self' vercel.com *.vercel.com *.vercel.sh vercel.live *.codesandbox.io https://www.youtube-nocookie.com assets.vercel.com wss://*.vercel.com;worker-src 'self' blob:;frame-ancestors 'self' https://vercel.com https://app.contentful.com https://*.contentful.com https://*.vercel.sh https://*.vercel.com https://claude.ai https://37a30e4bfcf9dbabb336cfdd75e343b1.claudemcpcontent.com https://ac6127567836815e3d8be55c5ee20681.claudemcpcontent.com https://sitemap.playground-vercel.tools;
+content-type: text/html; charset=utf-8
+critical-ch: Sec-CH-Prefers-Color-Scheme
+date: Wed, 23 Dec 2026 13:16:33 GMT
+etag: "bc2a938d5d6925a7da691b121877c40c"
+feature-policy: fullscreen 'self' https://www.youtube.com https://www.youtube-nocookie.com; camera 'none'
+link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/ai-catalog+json", </.well-known/agent-skills/index.json>; rel="agent-skills"; type="application/json"
+referrer-policy: origin-when-cross-origin
+server: Vercel
+set-cookie: _v-consent=%7B%22essential%22%3Atrue%2C%22analytics%22%3Atrue%2C%22marketing%22%3Atrue%2C%22functional%22%3Atrue%2C%22version%22%3A1%7D; Path=/; Expires=Thu, 23 Dec 2027 13:16:33 GMT; Max-Age=31536000; Domain=.vercel.com; Secure; SameSite=lax
+set-cookie: _v-visitor-id=Ar2lER_xKkCKu2zzWAYBH; Path=/; Expires=Tue, 23 Mar 2027 13:16:33 GMT; Max-Age=7776000; Domain=.vercel.com; Secure; SameSite=lax
+set-cookie: _v-visitor-id-renewed=1; Path=/; Expires=Thu, 24 Dec 2026 13:16:33 GMT; Max-Age=86400; Domain=.vercel.com; Secure; SameSite=lax
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-download-options: noopen
+x-frame-options: DENY
+x-matched-path: /precomputed/exp~-empty-/home/eyJhbGciOiJIUzI1NiJ9._Q.mHmLW2RFGGLa39LY4KWShHfBjo5cBdMiaDN0KcY7m68/redesign-2026
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+x-pathname: /
+x-powered-by: Next.js, Payload
+x-vercel-cache: HIT
+x-vercel-id: bom1::qbf8f-1798031793848-27bb625b34cb
+x-xss-protection: 0
+content-length: 622027
+
+forbes.com
+HTTP/2 403 
+content-type: text/html;charset=utf-8
+server: DataDome
+x-datadome: protected
+accept-ch: Sec-CH-UA,Sec-CH-UA-Mobile,Sec-CH-UA-Platform,Sec-CH-UA-Arch,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Model,Sec-CH-Device-Memory,Sec-CH-UA-Platform-Version,Sec-CH-UA-Form-Factors
+charset: utf-8
+cache-control: max-age=0, private, no-cache, no-store, must-revalidate
+pragma: no-cache
+access-control-allow-credentials: true
+access-control-expose-headers: x-dd-b, x-set-cookie
+access-control-allow-origin: *
+x-datadome-cid: AHrlqAAAAAMAur_Gw1wgRR4AGyJDSA==
+x-dd-b: 2
+set-cookie: datadome=rowanuZIRv03qkd0t2J8WF_TtkfnP9DOKJmlSB4_KlAmwtLXkbutx7aOZZwufGKdpEMQyMWXhpzfJvTcuU7~5fYrN1XZkG906awVKTHtl4A9LMxEaBNu0CXK_pDH~Ykj; Max-Age=31536000; Domain=.forbes.com; Path=/; Secure; SameSite=None
+x-fastly-backend: datadome
+accept-ranges: bytes
+date: Wed, 23 Dec 2026 13:16:34 GMT
+via: 1.1 varnish
+x-served-by: cache-bom-vanm7210065-BOM
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1798031794.029047,VS0,VE4
+x-country-code: NP
+x-postal-code: 44608
+x-region: P3
+x-city-code: tokha saraswati
+permissions-policy: unload=()
+x-frame-options: SAMEORIGIN
+content-security-policy: upgrade-insecure-requests
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+state: PASS
+referrer-policy: strict-origin-when-cross-origin
+content-length: 770
+
