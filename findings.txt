@@ -47,3 +47,6 @@ ASSIGNMENT QUESTIONS
 -> Daraz returned 301, meaning its website has permanently moved to another URL. LF Technology returned 302, meaning it temporarily redirects visitors to another URL. Forbes returned 403, meaning my request was forbidden or blocked by its security system.
 3. What was the hardest thing in Week 1, and when did it finally make sense?
 -> Understanding HTTP response headers was difficult for me. When I practice with few URLs , it finally made sense for me.
+
+
+Fixing Errors
